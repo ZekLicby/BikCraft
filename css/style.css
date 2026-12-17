@@ -7,5 +7,8 @@
 /* Home */
 @import url("./home/introducao.css");
 
-/* Components */
+/* Utilidades */
 @import url("./utils/components.css");
+
+/* Bicicletas */
+@import url("./bicicletas/bicicletas-lista.css");
