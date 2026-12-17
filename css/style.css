@@ -1,4 +1,7 @@
 @import url("./global/global.css");
+@import url("./utils/typography.css");
+@import url("./utils/colors.css");
+
 @import url("./global/header.css");
 
 /* Home */
